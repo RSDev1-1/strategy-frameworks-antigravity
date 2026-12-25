@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "boards": {
+      "serverUrl": "https://strategy.responseshift.com/plugin/mcp"
+    }
+  }
+}
