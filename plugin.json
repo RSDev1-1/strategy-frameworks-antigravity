@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "strategy-frameworks",
   "displayName": "Strategy Frameworks",
-  "version": "1.0.0",
-  "description": "The same board every time you choose between markets, offers or partners. Thirteen frameworks for consultants and founders, such as options matrix.",
+  "version": "1.0.1",
+  "description": "The same board every time you choose between options, and short questions answered with causes and two ways to go. Thirteen strategy frameworks.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "My client can open in one new region next year: the north, the coast or the capital. Which one?",

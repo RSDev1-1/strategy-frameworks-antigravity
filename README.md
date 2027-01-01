@@ -42,6 +42,15 @@ changing around the company.
 
 A Lean Canvas opens with customer, problem, offer and how it earns, side by side.
 
+**Ask a short question, no board needed.** Ask:
+
+> A much larger rival is moving into our field. How does a small firm like ours stand up
+> to it?
+
+Your agent answers in text from short notes on fourteen strategy subjects that come with
+the plugin: what a large rival will and will not do, two ways to go
+and the sign that would tip it. The choice stays yours.
+
 ## Set it up once
 
 Add the plugin, open it under **Plugins**, **Installed**, and sign in once with a Response
